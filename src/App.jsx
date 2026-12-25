@@ -22,8 +22,6 @@ const App = () => {
           </p>
 
           <h2 className="text-7xl font-bold my-4">{count}</h2>
-
-          <p className="text-sm text-slate-400">Even Number</p>
         </div>
 
         {/* Counter Buttons */}
